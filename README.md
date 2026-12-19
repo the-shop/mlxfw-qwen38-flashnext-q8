@@ -346,7 +346,7 @@ inherited unchanged; the full text governs and this summary does not.
   commercial purpose. Internal use is exempt only while it does not make the model, its outputs or
   its underlying capabilities available to any third party.
 
-The scripts and code in this repository are under the MIT License ([`LICENSE-CODE`](LICENSE-CODE)).
+The scripts and code in this repository are under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE-CODE) ([the-shop/mitnc](https://github.com/the-shop/mitnc)).
 
 [^pack40]: The 40 GiB harness-A pack values were measured in an earlier window on 2026-10-10;
     every other value comes from two later windows the same day.
